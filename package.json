@@ -1335,7 +1335,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/bytes": "^3.1.6",
+    "@types/bytes": "^3.1.7",
     "@types/mocha": "^10.0.10",
     "@types/node": "^24",
     "@types/vscode": "^1.146.0",
