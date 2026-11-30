@@ -355,10 +355,10 @@
   resolved "https://registry.yarnpkg.com/@tokenizer/token/-/token-0.3.0.tgz#fe98a93fe789247e998c75e74e9c7c63217aa276"
   integrity sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A==
 
-"@types/bytes@^3.1.6":
-  version "3.1.6"
-  resolved "https://registry.yarnpkg.com/@types/bytes/-/bytes-3.1.6.tgz#31ecc4013092ede3b6c879f48ca088989faa647a"
-  integrity sha512-mZP7MVbCf8q2nBMwll27TyVnObEo9lNuXtQ+XU5EBGiFxtm9qfWm0YL4KTMQBwcVlOZB+th51gFIDYFFBiK7IQ==
+"@types/bytes@^3.1.7":
+  version "3.1.7"
+  resolved "https://registry.yarnpkg.com/@types/bytes/-/bytes-3.1.7.tgz#f8fa7dee6eaa439514d2f085bad4792a90aaea2f"
+  integrity sha512-r8MhI3qNTjcnHvIG20+z+qMZnqGsHTMxfJUssNidIiecInEyGE3DZ90V0SKZwGSMSMCbNd+i3w+J+tCCIBpZug==
 
 "@types/esrecurse@^4.3.1":
   version "4.3.1"
