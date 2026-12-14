@@ -1330,7 +1330,7 @@
     "bytes": "^3.1.2",
     "jose": "^6.3.0",
     "json-schema-library": "^11.6.16",
-    "ws": "^8.23.1",
+    "ws": "^8.23.2",
     "yocto-queue": "^1.2.2"
   },
   "devDependencies": {
